@@ -1,0 +1,35 @@
+/* App-level overrides */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Responsive grid breakdowns for the two-column layouts */
+@media (max-width: 900px) {
+  /* Hero stats */
+  .editorial-container [style*="gridTemplateColumns: '80px 1fr 160px 80px 80px'"] {
+    display: none;
+  }
+
+  /* Contact form stack */
+  .contact-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Footer grid */
+  .footer-top-grid {
+    grid-template-columns: 1fr 1fr !important;
+  }
+}
+
+/* Make OurWork table responsive */
+@media (max-width: 768px) {
+  .portfolio-row-grid {
+    grid-template-columns: 50px 1fr auto !important;
+  }
+  .portfolio-row-grid .col-category,
+  .portfolio-row-grid .col-year {
+    display: none;
+  }
+}

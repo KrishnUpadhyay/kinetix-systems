@@ -1,0 +1,85 @@
+import type { HostingSolution } from '../types';
+
+export const hostingSolutions: HostingSolution[] = [
+  {
+    id: 'web-hosting',
+    title: 'Web Hosting',
+    subtitle: 'High-speed, optimized environments for company websites and portfolios.',
+    iconName: 'Globe',
+    badge: 'Popular',
+    highlights: [
+      'Reliable website hosting configuration',
+      'Website deployment & environment setup',
+      'SSL certificate setup (HTTPS enforced)',
+      'Website migration with zero data loss',
+    ],
+    recommendedWorkload: 'Corporate portals, landing pages, marketing websites, and blogs.',
+  },
+  {
+    id: 'vps-hosting',
+    title: 'VPS Hosting',
+    subtitle: 'Dedicated computing power, isolated resources, and complete OS flexibility.',
+    iconName: 'Server',
+    badge: 'High Performance',
+    highlights: [
+      'Virtual private server configuration',
+      'Linux server setup (Ubuntu / Debian / AlmaLinux)',
+      'Application deployment (Node.js, Python, PHP)',
+      'Server administration & ongoing security patches',
+    ],
+    recommendedWorkload: 'Growing web applications, custom software backends, and multi-service stacks.',
+  },
+  {
+    id: 'cloud-hosting',
+    title: 'Cloud Hosting',
+    subtitle: 'Elastic cloud infrastructure that scales smoothly with your user traffic.',
+    iconName: 'Cloud',
+    badge: 'Elastic Scale',
+    highlights: [
+      'Cloud application deployment',
+      'Scalable infrastructure provisioning',
+      'Cloud configuration & networking setup',
+      'Resource management & cost optimization',
+    ],
+    recommendedWorkload: 'SaaS platforms, e-commerce stores with peak seasons, and dynamic web apps.',
+  },
+  {
+    id: 'domain-dns',
+    title: 'Domain & DNS Management',
+    subtitle: 'Rock-solid DNS routing, registrar setups, and domain security verification.',
+    iconName: 'Network',
+    highlights: [
+      'Domain registration assistance & transfer',
+      'DNS configuration (A, AAAA, CNAME, TXT)',
+      'Domain connection to hosting & mailboxes',
+      'SSL configuration & DNSSEC implementation',
+    ],
+    recommendedWorkload: 'New brand launches, domain acquisitions, and cross-provider DNS setups.',
+  },
+  {
+    id: 'database-hosting',
+    title: 'Database Hosting',
+    subtitle: 'Secure, high-availability database setups engineered for data integrity.',
+    iconName: 'Database',
+    highlights: [
+      'MySQL and PostgreSQL setup & configuration',
+      'Secure access management & SSL connections',
+      'Automated backup and disaster recovery',
+      'Performance tuning and query caching setup',
+    ],
+    recommendedWorkload: 'Transactional applications, analytics repositories, and relational data stores.',
+  },
+  {
+    id: 'server-management',
+    title: 'Server Management',
+    subtitle: 'Proactive maintenance, uptime supervision, and system optimization.',
+    iconName: 'ShieldAlert',
+    highlights: [
+      'Continuous server health & resource monitoring',
+      'Firewall setup & security hardening',
+      'Automated software updates and kernel patches',
+      'Performance optimization & log rotation',
+    ],
+    recommendedWorkload: 'Mission-critical production servers that cannot afford unexpected downtime.',
+  },
+];

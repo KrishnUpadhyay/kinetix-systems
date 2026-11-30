@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+/* ===================================================================
+   KINETIX SYSTEMS — ARCHITECTURAL EDITORIAL DESIGN SYSTEM v5.0
+   Palette: Warm Beige (#DDD0C8) × Dark Grey (#323232)
+   Typography: Plus Jakarta Sans + JetBrains Mono
+   =================================================================== */
+
+:root {
+  --beige:       #DDD0C8;
+  --beige-light: #EAE0DA;
+  --beige-dark:  #C5B6AC;
+  --grey:        #323232;
+  --grey-deep:   #262626;
+  --grey-mid:    #5A5552;
+  --grey-muted:  #A89F99;
+
+  --bg:          var(--grey);
+  --surface:     var(--grey-deep);
+  --card:        #2B2B2B;
+  --accent:      var(--beige);
+  --accent-dk:   var(--beige-dark);
+  --text:        var(--beige);
+  --muted:       var(--grey-muted);
+  --ghost:       #3D3D3D;
+
+  --rule:        rgba(221, 208, 200, 0.14);
+  --rule-lt:     rgba(221, 208, 200, 0.24);
+  --rule-dark:   rgba(50, 50, 50, 0.15);
+}
+
+/* ===================== BASE ===================== */
+html {
+  scroll-behavior: smooth;
+  background-color: var(--grey);
+  color: var(--beige);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--grey);
+  color: var(--beige);
+  overflow-x: hidden;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+::selection {
+  background: var(--beige);
+  color: var(--grey);
+}
+
+/* ===================== TYPOGRAPHY ===================== */
+.font-condensed { font-family: 'Plus Jakarta Sans', sans-serif; }
+.font-mono      { font-family: 'JetBrains Mono', monospace; }
+.font-body      { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+.display-hero {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+
+.display-section {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.display-number {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+/* ===================== LAYOUT ===================== */
+.strip { width: 100%; position: relative; overflow: hidden; }
+
+.strip-rule       { border-top: 1px solid var(--rule); }
+.strip-rule-light { border-top: 1px solid var(--rule-lt); }
+
+.editorial-container {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 clamp(1.5rem, 4vw, 4.5rem);
+}
+
+/* ===================== ACCENT UTILS ===================== */
+.text-acid        { color: var(--beige); }
+.bg-acid          { background-color: var(--beige); }
+.border-acid      { border-color: var(--beige); }
+.index-label-acid {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--beige);
+}
+
+/* ===================== INDEX LABEL ===================== */
+.index-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--grey-muted);
+}
+
+/* ===================== RULE LINES ===================== */
+.rule-h      { width: 100%; height: 1px; background: var(--rule); }
+.rule-h-dark { width: 100%; height: 1px; background: var(--rule-dark); }
+.rule-v      { width: 1px; height: 100%; background: var(--rule); }
+
+/* ===================== BUTTONS ===================== */
+/* Primary — Beige on Dark Grey */
+.btn-acid {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 28px;
+  background: var(--beige);
+  color: var(--grey);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: -0.01em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+  position: relative;
+}
+.btn-acid:hover {
+  transform: translateY(-2px);
+  background: var(--beige-light);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Dark Grey button for Beige sections */
+.btn-dark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 28px;
+  background: var(--grey);
+  color: var(--beige);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: -0.01em;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease;
+}
+.btn-dark:hover {
+  transform: translateY(-2px);
+  background: var(--grey-deep);
+  box-shadow: 0 10px 24px rgba(50, 50, 50, 0.22);
+}
+
+/* Outline */
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 27px;
+  background: transparent;
+  color: var(--beige);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: -0.01em;
+  border: 1px solid var(--rule-lt);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+.btn-outline:hover {
+  border-color: var(--beige);
+  background: rgba(221, 208, 200, 0.08);
+  transform: translateY(-2px);
+}
+
+/* ===================== TICKER ===================== */
+@keyframes ticker {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.ticker-inner {
+  animation: ticker 28s linear infinite;
+  white-space: nowrap;
+  display: flex;
+}
+.ticker-inner:hover { animation-play-state: paused; }
+
+/* ===================== SERVICE STRIP ===================== */
+.service-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--rule);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  gap: 16px;
+}
+.service-strip:hover               { border-bottom-color: var(--beige); }
+.service-strip:hover .service-arrow{ transform: translate(4px, -4px); color: var(--beige); }
+.service-strip:hover .service-title{ color: var(--beige-light); }
+.service-arrow { transition: transform 0.2s ease, color 0.2s ease; color: var(--grey-muted); flex-shrink: 0; }
+
+/* ===================== PORTFOLIO STRIP ===================== */
+.portfolio-item {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  align-items: center;
+  gap: 32px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--rule-dark);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+.portfolio-item:hover               { padding-left: 12px; }
+.portfolio-item:hover .portfolio-num{ color: var(--grey); }
+
+/* ===================== PROCESS STEP ===================== */
+.process-step {
+  padding: 40px 0;
+  border-bottom: 1px solid var(--rule);
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* ===================== SCROLLBAR ===================== */
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: var(--grey); }
+::-webkit-scrollbar-thumb { background: var(--grey-mid); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--beige); }
+
+/* ===================== CONTACT FORM ===================== */
+.brutal-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--rule-lt);
+  padding: 14px 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  color: var(--beige);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.brutal-input::placeholder { color: var(--grey-muted); }
+.brutal-input:focus        { border-bottom-color: var(--beige); }
+
+.brutal-select {
+  width: 100%;
+  background: var(--grey-deep);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.95rem;
+  color: var(--beige);
+  outline: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+/* ===================== ANIMATIONS ===================== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
+}
+
+.animate-fade-up    { animation: fadeUp 0.6s ease forwards; }
+.pulse-dot          { animation: pulseDot 1.8s ease-in-out infinite; }
+
+/* ===================== MEDIA QUERIES ===================== */
+@media (max-width: 768px) {
+  .process-step { grid-template-columns: 1fr; gap: 8px; }
+  .portfolio-item { grid-template-columns: 50px 1fr auto; gap: 16px; padding: 20px 0; }
+}
