@@ -8,9 +8,9 @@ interface HeroProps {
 
 export const Hero: React.FC<HeroProps> = ({ onExploreCapabilities, onStartConversation }) => {
   const stats = [
-    { num: '150+', label: 'Projects Delivered' },
-    { num: '8+',   label: 'Years Experience'   },
-    { num: '40+',  label: 'Active Clients'     },
+    { num: '10+',  label: 'Projects Delivered' },
+    { num: '5+',   label: 'Specialists'        },
+    { num: '5+',   label: 'Active Clients'     },
     { num: '99.9%',label: 'Uptime SLA'         },
   ];
 
@@ -180,7 +180,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreCapabilities, onStartConver
       <div className="relative z-10 border-t" style={{ borderColor: 'rgba(221,208,200,0.12)' }}>
         <div className="editorial-container">
           <div className="flex items-center justify-between py-4">
-            <span className="index-label">KINETIX SYSTEMS · EST. 2016</span>
+            <span className="index-label">KINETIX SYSTEMS · EST. 2026</span>
             <button
               onClick={onExploreCapabilities}
               className="flex items-center gap-2 index-label transition-colors cursor-pointer"

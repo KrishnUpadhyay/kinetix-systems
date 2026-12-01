@@ -2,10 +2,10 @@ import React from 'react';
 
 export const DigitalEngineering: React.FC = () => {
   const credentials = [
-    { label: 'Founded',      value: '2016'                   },
+    { label: 'Founded',      value: '2026'                   },
     { label: 'Headquarters', value: 'India (Global Delivery)' },
-    { label: 'Team Size',    value: '15+ Specialists'         },
-    { label: 'Clients',      value: '40+ Active'              },
+    { label: 'Team Size',    value: '5+ Specialists'          },
+    { label: 'Clients',      value: '5+ Active'               },
     { label: 'Industries',   value: '12 Verticals'            },
     { label: 'Languages',    value: '8 Supported'             },
   ];
