@@ -34,7 +34,7 @@ const LINK_COLUMNS = [
       { label: 'WhatsApp',  href: 'https://wa.me/918780208759',              external: true },
       { label: 'Call',      href: 'tel:+918780208759',                       external: false },
       { label: 'Email',     href: 'mailto:hello@kinetixsystems.in',          external: true },
-      { label: 'LinkedIn',  href: 'https://linkedin.com/company/kinetix',    external: true },
+      { label: 'LinkedIn',  href: 'https://www.linkedin.com/in/krishn-upadhyay-93b459248', external: true },
       { label: 'GitHub',    href: 'https://github.com/KrishnUpadhyay',       external: true },
     ],
   },

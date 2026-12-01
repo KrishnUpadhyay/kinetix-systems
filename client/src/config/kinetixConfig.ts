@@ -45,7 +45,7 @@ export const kinetixConfig = {
 
   // Social & Professional Profiles
   social: {
-    linkedin: 'https://linkedin.com/company/kinetix-systems-official',
+    linkedin: 'https://www.linkedin.com/in/krishn-upadhyay-93b459248',
     github: 'https://github.com/KrishnUpadhyay',
   },
 
