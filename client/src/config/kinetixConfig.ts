@@ -30,15 +30,15 @@ export const kinetixConfig = {
   contact: {
     email: 'contact@kinetixsystems.com',
     supportEmail: 'infra@kinetixsystems.com',
-    phone: '+1 (555) 019-2834',
-    displayPhone: '+1 (555) 019-2834',
+    phone: '+918780208759',
+    displayPhone: '+91 87802 08759',
     location: 'Global Engineering Operations • Remote First',
     responseCommitment: 'Direct Engineer Response within 24 Hours',
   },
 
   // WhatsApp Business Integration
   whatsapp: {
-    phoneNumber: '15550192834',
+    phoneNumber: '918780208759',
     defaultMessage:
       "Hello KINETIX, I'm interested in engineering our next digital project and infrastructure requirements.",
   },
@@ -46,7 +46,7 @@ export const kinetixConfig = {
   // Social & Professional Profiles
   social: {
     linkedin: 'https://linkedin.com/company/kinetix-systems-official',
-    github: 'https://github.com/kinetix-systems',
+    github: 'https://github.com/KrishnUpadhyay',
   },
 
   // API Endpoints

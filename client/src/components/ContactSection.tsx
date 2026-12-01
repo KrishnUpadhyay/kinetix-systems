@@ -143,9 +143,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             {/* Contact details */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
               {[
-                { label: 'Email',    value: 'hello@kinetixsystems.in',  href: 'mailto:hello@kinetixsystems.in'  },
-                { label: 'WhatsApp', value: '+91 98765 43210',          href: 'https://wa.me/919876543210'      },
-                { label: 'Location', value: 'India — Global Delivery',  href: undefined                         },
+                { label: 'Email',    value: 'hello@kinetixsystems.in',      href: 'mailto:hello@kinetixsystems.in'      },
+                { label: 'Phone / WhatsApp', value: '+91 87802 08759',       href: 'https://wa.me/918780208759'          },
+                { label: 'GitHub',   value: 'github.com/KrishnUpadhyay',     href: 'https://github.com/KrishnUpadhyay'   },
+                { label: 'Location', value: 'India — Global Delivery',       href: undefined                             },
               ].map((item, i) => (
                 <div key={i} style={{ borderBottom: '1px solid rgba(221,208,200,0.14)', paddingBottom: 20 }}>
                   <div className="index-label" style={{ marginBottom: 4 }}>{item.label}</div>

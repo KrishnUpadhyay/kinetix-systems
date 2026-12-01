@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 
 export const WhatsAppFloat: React.FC = () => {
   const [hover, setHover] = useState(false);
-  const waLink = 'https://wa.me/919876543210?text=Hi%20KINETIX%2C%20I%20would%20like%20to%20discuss%20a%20project.';
+  const waLink = 'https://wa.me/918780208759?text=Hi%20KINETIX%2C%20I%20would%20like%20to%20discuss%20a%20project.';
 
   return (
     <a
