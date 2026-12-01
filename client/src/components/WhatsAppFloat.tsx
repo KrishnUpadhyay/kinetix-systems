@@ -12,23 +12,14 @@ export const WhatsAppFloat: React.FC = () => {
       id="whatsapp-float"
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
+      className="fixed bottom-4 right-4 sm:bottom-7 sm:right-7 z-[999] flex items-center gap-2.5 rounded-full no-underline transition-all duration-200"
       style={{
-        position: 'fixed',
-        bottom: 24,
-        right: 24,
-        zIndex: 999,
-        display: 'flex',
-        alignItems: 'center',
-        gap: 9,
         background: hover ? '#EAE0DA' : '#DDD0C8',
         color: '#323232',
-        padding: '11px 18px',
-        borderRadius: '9999px',
+        padding: '10px 16px',
         fontFamily: "'Plus Jakarta Sans', sans-serif",
         fontWeight: 600,
-        fontSize: '0.85rem',
-        textDecoration: 'none',
-        transition: 'transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease',
+        fontSize: '0.82rem',
         transform: hover ? 'translateY(-2px)' : 'none',
         boxShadow: '0 8px 24px rgba(0, 0, 0, 0.28)',
       }}

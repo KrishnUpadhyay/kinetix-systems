@@ -72,9 +72,8 @@ export const Footer: React.FC<FooterProps> = ({
 
         {/* Top block */}
         <div
-          className="grid gap-12"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1fr_1fr] gap-10 lg:gap-12"
           style={{
-            gridTemplateColumns: 'minmax(0,1.5fr) repeat(3, minmax(0,1fr))',
             padding: 'clamp(3rem, 6vh, 5rem) 0',
             borderBottom: '1px solid rgba(221,208,200,0.12)',
           }}

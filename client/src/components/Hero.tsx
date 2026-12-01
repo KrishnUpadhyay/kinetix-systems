@@ -156,8 +156,7 @@ export const Hero: React.FC<HeroProps> = ({ onExploreCapabilities, onStartConver
 
             {/* RIGHT: 3D Kinetic Model (visible on tablet & desktop) */}
             <div
-              className="md:col-span-5 flex items-center justify-center relative"
-              style={{ height: 'clamp(340px, 50vh, 520px)' }}
+              className="md:col-span-5 flex items-center justify-center relative h-[280px] sm:h-[340px] md:h-[480px]"
             >
               <div
                 style={{

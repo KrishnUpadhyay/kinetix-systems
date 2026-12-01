@@ -98,8 +98,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
         </div>
 
         <div
-          className="grid gap-16"
-          style={{ gridTemplateColumns: 'minmax(0,1fr) minmax(0,1fr)', alignItems: 'start' }}
+          className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-start"
         >
 
           {/* Left — Headline + info */}
@@ -204,8 +203,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({
             ) : (
               <form ref={formRef} onSubmit={handleSubmit} noValidate>
                 <div
-                  className="grid gap-0"
-                  style={{ gridTemplateColumns: '1fr 1fr', columnGap: 32 }}
+                  className="grid grid-cols-1 sm:grid-cols-2 gap-x-8"
                 >
                   <div style={{ marginBottom: 28 }}>
                     <label className="index-label" style={{ display: 'block', marginBottom: 8 }}>Full Name *</label>

@@ -103,12 +103,10 @@ export const Manifesto: React.FC = () => {
 
           {/* Three belief pillars */}
           <div
-            className="grid border-t"
+            className="grid grid-cols-1 md:grid-cols-3 border-t"
             style={{
               borderColor: 'rgba(50,50,50,0.16)',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-              paddingTop: '3rem',
-              gap: '0',
+              paddingTop: '2.5rem',
             }}
           >
             {[
@@ -118,10 +116,7 @@ export const Manifesto: React.FC = () => {
             ].map((p, i) => (
               <div
                 key={i}
-                style={{
-                  padding: '2rem',
-                  borderRight: i < 2 ? '1px solid rgba(50,50,50,0.14)' : 'none',
-                }}
+                className={`py-6 md:p-8 ${i < 2 ? 'border-b md:border-b-0 md:border-r border-[#323232]/15' : ''}`}
               >
                 <span
                   style={{

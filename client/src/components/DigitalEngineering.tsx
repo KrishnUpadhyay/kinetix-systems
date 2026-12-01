@@ -33,8 +33,7 @@ export const DigitalEngineering: React.FC = () => {
 
         {/* Two-column layout */}
         <div
-          className="grid gap-16"
-          style={{ gridTemplateColumns: 'minmax(0,1.2fr) minmax(0,0.8fr)', alignItems: 'start' }}
+          className="grid grid-cols-1 lg:grid-cols-[1.2fr_0.8fr] gap-12 lg:gap-16 items-start"
         >
           {/* Left: Statement */}
           <div>
@@ -125,13 +124,7 @@ export const DigitalEngineering: React.FC = () => {
 
           {/* Right: Tech stack columns */}
           <div
-            className="hidden lg:grid"
-            style={{
-              gridTemplateColumns: '1fr 1fr',
-              gap: 0,
-              borderLeft: '1px solid rgba(221,208,200,0.14)',
-              paddingLeft: '3rem',
-            }}
+            className="grid grid-cols-2 gap-6 lg:gap-8 lg:border-l lg:border-[#DDD0C8]/15 lg:pl-12 pt-8 lg:pt-0 border-t lg:border-t-0 border-[#DDD0C8]/15"
           >
             {techColumns.map((col, ci) => (
               <div key={ci} style={{ marginBottom: '2rem' }}>

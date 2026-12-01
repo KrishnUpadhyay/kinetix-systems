@@ -103,9 +103,9 @@ export const OurWork: React.FC<OurWorkProps> = ({ onInquireProject }) => {
           </p>
         </div>
 
-        {/* Column headers */}
+        {/* Column headers (desktop only) */}
         <div
-          className="grid"
+          className="hidden md:grid"
           style={{
             gridTemplateColumns: '80px 1fr 160px 80px 80px',
             gap: 24,
@@ -131,80 +131,69 @@ export const OurWork: React.FC<OurWorkProps> = ({ onInquireProject }) => {
         </div>
 
         {/* Project rows */}
-        {PROJECTS.map((p, i) => (
-          <div
-            key={i}
-            onClick={() => onInquireProject(p.title)}
-            role="button"
-            tabIndex={0}
-            onKeyDown={(e) => e.key === 'Enter' && onInquireProject(p.title)}
-            className="grid group cursor-pointer"
-            style={{
-              gridTemplateColumns: '80px 1fr 160px 80px 80px',
-              gap: 24,
-              padding: '1.5rem 0',
-              borderBottom: '1px solid rgba(50,50,50,0.12)',
-              transition: 'background 0.2s ease, padding 0.2s ease, color 0.2s ease',
-              alignItems: 'center',
-              color: '#323232',
-            }}
-            onMouseEnter={(e) => {
-              (e.currentTarget as HTMLElement).style.paddingLeft = '12px';
-              (e.currentTarget as HTMLElement).style.background = '#323232';
-              (e.currentTarget as HTMLElement).style.color = '#DDD0C8';
-            }}
-            onMouseLeave={(e) => {
-              (e.currentTarget as HTMLElement).style.paddingLeft = '0';
-              (e.currentTarget as HTMLElement).style.background = 'transparent';
-              (e.currentTarget as HTMLElement).style.color = '#323232';
-            }}
-          >
-            <span
-              className="display-number"
-              style={{ fontSize: '1rem', opacity: 0.65, fontStyle: 'normal' }}
+        <div className="mt-8 md:mt-0 border-t md:border-t-0" style={{ borderColor: 'rgba(50,50,50,0.18)' }}>
+          {PROJECTS.map((p, i) => (
+            <div
+              key={i}
+              onClick={() => onInquireProject(p.title)}
+              role="button"
+              tabIndex={0}
+              onKeyDown={(e) => e.key === 'Enter' && onInquireProject(p.title)}
+              className="grid grid-cols-[44px_1fr_auto] md:grid-cols-[80px_1fr_160px_80px_80px] gap-4 md:gap-6 py-5 md:py-6 border-b items-center cursor-pointer transition-all duration-200 hover:bg-[#323232] hover:text-[#DDD0C8] hover:px-3 text-[#323232]"
+              style={{ borderColor: 'rgba(50,50,50,0.12)' }}
             >
-              {p.num}
-            </span>
-            <div>
-              <div
-                className="display-section"
-                style={{ fontSize: 'clamp(0.9rem, 1.8vw, 1.4rem)', lineHeight: 1.2 }}
+              <span
+                className="display-number"
+                style={{ fontSize: '0.95rem', opacity: 0.65, fontStyle: 'normal' }}
               >
-                {p.title}
+                {p.num}
+              </span>
+              <div className="min-w-0">
+                <div
+                  className="display-section"
+                  style={{ fontSize: 'clamp(1rem, 1.8vw, 1.4rem)', lineHeight: 1.25 }}
+                >
+                  {p.title}
+                </div>
+                <div
+                  style={{
+                    fontFamily: "'JetBrains Mono', monospace",
+                    fontSize: '0.68rem',
+                    letterSpacing: '0.08em',
+                    opacity: 0.75,
+                    marginTop: 4,
+                  }}
+                >
+                  {p.outcome}
+                </div>
+                <div className="md:hidden text-xs opacity-70 mt-1">
+                  {p.category} · {p.year}
+                </div>
               </div>
-              <div
+              <span
+                className="hidden md:block"
                 style={{
-                  fontFamily: "'JetBrains Mono', monospace",
-                  fontSize: '0.65rem',
-                  letterSpacing: '0.1em',
+                  fontFamily: "'Plus Jakarta Sans', sans-serif",
+                  fontSize: '0.8rem',
                   opacity: 0.75,
-                  marginTop: 4,
                 }}
               >
-                {p.outcome}
-              </div>
+                {p.category}
+              </span>
+              <span
+                className="hidden md:block"
+                style={{
+                  fontFamily: "'JetBrains Mono', monospace",
+                  fontSize: '0.75rem',
+                  opacity: 0.75,
+                }}
+              >
+                {p.year}
+              </span>
+              <span style={{ fontSize: '1.1rem', opacity: 0.75 }}>↗</span>
             </div>
-            <span
-              style={{
-                fontFamily: "'Plus Jakarta Sans', sans-serif",
-                fontSize: '0.8rem',
-                opacity: 0.75,
-              }}
-            >
-              {p.category}
-            </span>
-            <span
-              style={{
-                fontFamily: "'JetBrains Mono', monospace",
-                fontSize: '0.75rem',
-                opacity: 0.75,
-              }}
-            >
-              {p.year}
-            </span>
-            <span style={{ fontSize: '1.1rem', opacity: 0.75 }}>↗</span>
-          </div>
-        ))}
+          ))}
+        </div>
 
         {/* Footer CTA */}
         <div

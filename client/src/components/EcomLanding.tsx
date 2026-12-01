@@ -126,7 +126,7 @@ export const EcomLanding: React.FC<EcomLandingProps> = ({ onGetStarted }) => {
         <div className="editorial-container" style={{ position:'relative', zIndex:1 }}>
           <Chip>KINETIX E-COMMERCE SOLUTIONS</Chip>
 
-          <div style={{ display:'grid', gridTemplateColumns:'minmax(0,1fr) minmax(0,460px)', gap:'3rem 4rem', alignItems:'center', marginTop:28 }}>
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_460px] gap-10 lg:gap-16 items-center mt-7">
             <div>
               <h1 style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontWeight:900, fontStyle: 'normal', fontSize:'clamp(2.8rem,6vw,5.5rem)', lineHeight:0.92, textTransform:'uppercase', marginBottom:'1.25rem', color:'#DDD0C8' }}>
                 Build, Launch &amp;{' '}
@@ -216,8 +216,8 @@ export const EcomLanding: React.FC<EcomLandingProps> = ({ onGetStarted }) => {
       {/* FEATURES GRID — Beige */}
       <section style={{ padding:'clamp(5rem,10vh,8rem) 0', background:'#DDD0C8', color:'#323232' }}>
         <div className="editorial-container">
-          <div style={{ display:'grid', gridTemplateColumns:'minmax(0,1fr) minmax(0,2fr)', gap:'4rem', alignItems:'start', marginBottom:'3rem' }}>
-            <div style={{ position:'sticky', top:100 }}>
+          <div className="grid grid-cols-1 lg:grid-cols-[1fr_2fr] gap-10 lg:gap-16 items-start mb-12">
+            <div className="lg:sticky lg:top-24">
               <SectionLabel light>Everything You Need</SectionLabel>
               <SectionHeading light>A Complete Store, Built For You.</SectionHeading>
               <p style={{ color:'#5C5753', lineHeight:1.75, fontSize:'0.95rem', marginBottom:'2rem' }}>
@@ -226,7 +226,7 @@ export const EcomLanding: React.FC<EcomLandingProps> = ({ onGetStarted }) => {
               <button className="btn-dark" onClick={onGetStarted}>See What's Included →</button>
             </div>
 
-            <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:'1px', background:'rgba(50,50,50,0.14)', border:'1px solid rgba(50,50,50,0.14)' }}>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-px border border-[#323232]/15 bg-[#323232]/15">
               {features.map((f,i) => (
                 <div key={i} style={{ background:'#DDD0C8', padding:'1.75rem', transition:'background .2s' }}
                   onMouseEnter={e => { (e.currentTarget as HTMLDivElement).style.background='#E9DFD8'; }}
@@ -250,8 +250,8 @@ export const EcomLanding: React.FC<EcomLandingProps> = ({ onGetStarted }) => {
             <SectionHeading>Everything In One Dashboard.</SectionHeading>
           </div>
 
-          <div style={{ display:'grid', gridTemplateColumns:'repeat(3,1fr)', gridTemplateRows:'auto auto', gap:'1rem' }}>
-            <div style={{ gridColumn:'span 2', background:'#262626', border:'1px solid rgba(221,208,200,0.16)', padding:'2.5rem' }}>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="md:col-span-2 bg-[#262626] border border-[#DDD0C8]/15 p-8 sm:p-10">
               <div style={{ fontSize:'2.5rem', marginBottom:16 }}>💳</div>
               <h3 style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontWeight:800, fontSize:'1.5rem', textTransform:'uppercase', color:'#DDD0C8', marginBottom:12 }}>Multiple Payment Options</h3>
               <p style={{ color:'#A69D97', fontSize:'0.9rem', lineHeight:1.65, maxWidth:400 }}>UPI, Credit/Debit Cards, Net Banking, EMI, Wallets, and Buy Now Pay Later — all activated from day one with zero transaction fees.</p>
@@ -262,7 +262,7 @@ export const EcomLanding: React.FC<EcomLandingProps> = ({ onGetStarted }) => {
               </div>
             </div>
 
-            <div style={{ gridRow:'span 2', background:'#262626', border:'1px solid rgba(221,208,200,0.16)', padding:'2.5rem', display:'flex', flexDirection:'column' }}>
+            <div className="md:row-span-2 bg-[#262626] border border-[#DDD0C8]/15 p-8 sm:p-10 flex flex-col">
               <div style={{ fontSize:'2.5rem', marginBottom:16 }}>📦</div>
               <h3 style={{ fontFamily:"'Plus Jakarta Sans',sans-serif", fontWeight:800, fontSize:'1.5rem', textTransform:'uppercase', color:'#DDD0C8', marginBottom:12 }}>Inventory &amp; Order Management</h3>
               <p style={{ color:'#A69D97', fontSize:'0.9rem', lineHeight:1.65, marginBottom:24 }}>Real-time stock updates, low-stock alerts, bulk product uploads, order tracking, and returns management — all in one panel.</p>

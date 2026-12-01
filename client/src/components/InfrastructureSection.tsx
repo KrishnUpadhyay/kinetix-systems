@@ -66,21 +66,12 @@ export const InfrastructureSection: React.FC<InfrastructureSectionProps> = ({ on
 
         {/* Metrics strip */}
         <div
-          className="grid"
-          style={{
-            gridTemplateColumns: 'repeat(auto-fit, minmax(120px, 1fr))',
-            borderTop: '1px solid rgba(221,208,200,0.14)',
-            borderBottom: '1px solid rgba(221,208,200,0.14)',
-            marginBottom: '4rem',
-          }}
+          className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 border-t border-b border-[#DDD0C8]/15 mb-12 lg:mb-16"
         >
           {INFRA_FEATURES.map((feat, i) => (
             <div
               key={i}
-              style={{
-                padding: '1.75rem 1.5rem',
-                borderRight: i < INFRA_FEATURES.length - 1 ? '1px solid rgba(221,208,200,0.12)' : 'none',
-              }}
+              className="p-5 sm:p-6 border-b sm:border-b-0 border-r border-[#DDD0C8]/10 last:border-r-0"
             >
               <div
                 className="display-number"
